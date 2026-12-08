@@ -126,4 +126,3 @@ The current scope is **bounded site-content staging**, not arbitrary repository 
 
 The recording shortens waiting and adds synthetic narration. Setup exposed a transport/participant identity mismatch; an initial model envelope needed normalization; mobile pastes joined the approval fields. Those fixes and operator recovery are [explicitly documented](web/demo/recording.json). The initial draft's model-generated content and checker policy were preserved; the current revised request then ran normally. Original human approval messages were reprocessed unchanged by the real release agent while recent. No human request or approval was automated. Three model calls were used, including the initial JSON failure, within the unchanged eight/day limit.
 
-See [submission materials](SUBMISSION.md) for the entry draft, working links, disclosures and the human submission step.
